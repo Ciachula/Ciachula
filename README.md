@@ -53,25 +53,25 @@
     <td colspan="4"><b>Before</b></td>
   </tr>
   <tr>
-    <td>May 2025 – Aug 2026</td>
+    <td>Nov 2024 – Jan 2026</td>
     <td><a href="https://www.carlsberggroup.com/about/about-the-carlsberg-group/carlsberg-shared-services/"><b>Carlsberg Shared Services</b></a></td>
     <td>Reporting Analyst</td>
     <td>Global brewer – shared services centre</td>
   </tr>
   <tr>
-    <td>May 2024 – Aug 2024</td>
+    <td>Apr 2024 – Nov 2024</td>
     <td><a href="https://imperial-tobacco.pl/"><b>Imperial Tobacco Polska S.A</b></a></td>
     <td>Junior Wholesale Analysis Specialist</td>
     <td>Tobacco and consumer goods manufacturer</td>
   </tr>
   <tr>
-    <td>Jan 2024 – May 2024</td>
+    <td>Jan 2023 – Apr 2024</td>
     <td><a href="https://imperial-tobacco.pl/"><b>Imperial Tobacco Polska S.A</b></a></td>
     <td>Internship in the Sales Operations Department</td>
     <td>Tobacco and consumer goods manufacturer</td>
   </tr>
   <tr>
-    <td>Jan 2023 – May 2023</td>
+    <td>Jul 2021 – Dec 2022</td>
     <td><a href="https://www.lazienkaplus.pl/"><b>Łazienkaplus.pl</b></a></td>
     <td>Finance Assistant</td>
     <td>Online bathroom furnishings retailer</td>
