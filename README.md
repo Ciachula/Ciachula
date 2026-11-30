@@ -36,7 +36,6 @@
 </td>
 </tr>
 </table>
----
 
 ## 💼 Experience <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
@@ -153,9 +152,6 @@
     </tr>
   </table>
 </div>
-
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ciachula&show_icons=true&locale=en" alt="ciachula" /></p>
 
 <!--
 **Ciachula/Ciachula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
