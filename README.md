@@ -1,12 +1,41 @@
-<h1 align="center">Hi 👋, my name is Bartek</h1>
-<h3 align="center">Senior BI Analyst</h3>
+## 🧠 About Me <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-- :memo: I'm currently learning: Data & Analytics Engineering (dbt, Databricks, DuckDB, Snowflake, data modeling)
-- :trophy: Microsoft Certified: PL-300 (Power BI Data Analyst), DP-600 (Fabric Analytics Engineer), DP-700 (Fabric Data Engineer)
-- 🌱 My **Portfolio Projects** are in: [Projects Repo.](https://github.com/Ciachula/Portfolio)
-- 📫 Email me at: kasperczakbartosz.bi@gmail.com
-
-
+<table width="100%">
+<tr>
+<td colspan="2" align="center">
+<h1>Hi 👋, I'm Bartek</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C8D0DE&center=true&vCenter=true&width=600&lines=Senior+BI+Analyst+%40+Carlsberg;Microsoft+Fabric+%E2%80%A2+Power+BI+%E2%80%A2+DAX;Learning+dbt+%E2%80%A2+Databricks+%E2%80%A2+DuckDB;Turning+data+into+decisions+%F0%9F%93%8A" alt="Typing SVG" />
+<br/><br/>
+<a href="https://bkdata.dev/" target="_blank"><img src="https://img.shields.io/badge/Website-bkdata.dev-4A3D56?style=for-the-badge&logo=googlechrome&logoColor=C8D0DE" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/bartoszkasperczak/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Profile-2C3A52?style=for-the-badge&logo=linkedin&logoColor=C8D0DE" alt="LinkedIn" /></a>
+<a href="https://github.com/Ciachula/Portfolio" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Projects-36445C?style=for-the-badge&logo=github&logoColor=C8D0DE" alt="Portfolio" /></a>
+<a href="mailto:kasperczakbartosz.bi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-3E4C66?style=for-the-badge&logo=gmail&logoColor=C8D0DE" alt="Email" /></a>
+</td>
+</tr>
+<tr>
+<td width="55%" valign="top">
+<h3>📌 Featured Projects</h3>
+<b>🧱 <a href="https://github.com/Ciachula/dbt-databricks-pipeline">dbt + Databricks Pipeline</a></b><br/>
+<sub>Daily job-postings pipeline: raw catalog → staging → star schema, SCD2 snapshots, incremental facts</sub>
+<br/><br/>
+<b>🦆 <a href="https://github.com/Ciachula/dbt-duckdb-pipeline">dbt + DuckDB Pipeline</a></b><br/>
+<sub>Serverless warehouse in one file, built on schedule by GitHub Actions, queryable from Python, Excel &amp; Power BI</sub>
+<br/><br/>
+<b>📂 <a href="https://github.com/Ciachula/Portfolio">Portfolio</a></b><br/>
+<sub>Power BI reports, Fabric &amp; analytics projects</sub>
+</td>
+<td width="45%" valign="top">
+<h3>🏆 Certifications</h3>
+<img src="https://img.shields.io/badge/PL--300-Power_BI_Data_Analyst-2C3A52?style=flat-square&logo=powerbi&logoColor=C8D0DE" alt="PL-300" /><br/>
+<img src="https://img.shields.io/badge/DP--600-Fabric_Analytics_Engineer-36445C?style=flat-square&logo=microsoft&logoColor=C8D0DE" alt="DP-600" /><br/>
+<img src="https://img.shields.io/badge/DP--700-Fabric_Data_Engineer-3E4C66?style=flat-square&logo=microsoft&logoColor=C8D0DE" alt="DP-700" />
+<h3>🚀 Now</h3>
+<img src="https://img.shields.io/badge/Working_On-dbt_Pipelines-4A3D56?style=flat-square" alt="Working on" /><br/>
+<img src="https://img.shields.io/badge/Learning-Analytics_Engineering_⚡-2C3A52?style=flat-square" alt="Learning" /><br/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Ciachula&left_color=2C3A52&right_color=3A4E68" alt="visitors" />
+</td>
+</tr>
+</table>
 ---
 
 ## 💼 Experience <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
