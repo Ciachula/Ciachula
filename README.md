@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, my name is Bartek</h1>
-<h3 align="center">Senior Reporting Analyst</h3>
+<h3 align="center">Senior BI Analyst</h3>
 
 - :memo: I'm currently learning: Data & Analytics Engineering (dbt, Databricks, DuckDB, Snowflake, data modeling)
 - :trophy: Microsoft Certified: PL-300 (Power BI Data Analyst), DP-600 (Fabric Analytics Engineer), DP-700 (Fabric Data Engineer)
